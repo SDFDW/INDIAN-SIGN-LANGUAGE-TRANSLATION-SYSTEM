@@ -54,6 +54,4 @@ The notebooks download the dataset from Roboflow and ask for your own `ROBOFLOW_
 
 Never commit API keys. This project reads keys from a `.env` file, which is listed in `.gitignore`.
 
-## Credits
 
-This project is based on the original *Indian-Sign-Language-To-Multiple-Regional-Language-Conversion* project by its original authors. Please see their repository for the original work.
