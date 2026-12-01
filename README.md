@@ -1,6 +1,6 @@
 # Indian Sign Language to Regional Language Conversion
 
-Real-time Indian Sign Language (ISL) detection using a YOLO model and a webcam. Detected signs are shown in **English, Hindi, Marathi, Punjabi or Tamil**, and a sequence of signs can be turned into a full sentence using Google Gemini.
+Real-time Indian Sign Language (ISL) detection using a YOLO model and a webcam. Detected signs are shown in English, Hindi, Marathi, Punjabi or Tamil, and a sequence of signs can be turned into a full sentence using Google Gemini.
 
 ## Features
 
@@ -15,7 +15,7 @@ Real-time Indian Sign Language (ISL) detection using a YOLO model and a webcam. 
 |------|---------|
 | `app.py` | Main desktop app (PyQt5 GUI) |
 | `file.py` | Simpler version of the GUI app |
-| `yolov8n.py` | OpenCV-only version (keys: `E` show signs, `C` change language, `Q` quit) |
+| `yolov8n.py` | OpenCV-only version (keys: E show signs, C change language, Q quit) |
 | `DatasetCreation.py` | Capture your own training images from the webcam |
 | `Sign_Lang_YOLOV8.ipynb` | Training notebook (YOLOv8) |
 | `Model_Training_V12.ipynb` | Training notebook (YOLOv12) |
@@ -34,7 +34,7 @@ Real-time Indian Sign Language (ISL) detection using a YOLO model and a webcam. 
    ```bash
    cp .env.example .env
    ```
-   then edit `.env`:
+   Then edit `.env`:
    ```
    GEMINI_API_KEY=your_gemini_api_key_here
    ```
@@ -49,6 +49,10 @@ python app.py
 ## Training your own model
 
 The notebooks download the dataset from Roboflow and ask for your own `ROBOFLOW_API_KEY` (set it as an environment variable, or enter it when prompted). To collect new images, run `python DatasetCreation.py`.
+
+## Security note
+
+Never commit API keys. This project reads keys from a `.env` file, which is listed in `.gitignore`.
 
 ## Security note
 
